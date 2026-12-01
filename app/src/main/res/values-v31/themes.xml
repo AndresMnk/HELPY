@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Desde Android 12, el sistema muestra su propia pantalla de inicio antes que la app.
+        Aquí la pintamos del mismo azul y sin ícono, para que se una sin cortes con la pantalla de carga.
+    -->
+    <style name="Theme.Helpy.Splash">
+        <item name="android:windowBackground">@color/azul</item>
+        <item name="android:statusBarColor">@color/azul</item>
+        <item name="android:navigationBarColor">@color/azul</item>
+        <item name="android:windowSplashScreenBackground">@color/azul</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/icono_vacio</item>
+    </style>
+</resources>

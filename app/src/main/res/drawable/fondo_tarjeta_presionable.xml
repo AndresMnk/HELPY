@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tarjeta que muestra una onda azul al tocarla -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/presionado">
+    <item android:drawable="@drawable/fondo_tarjeta" />
+</ripple>

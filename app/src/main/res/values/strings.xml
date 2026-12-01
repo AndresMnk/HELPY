@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Helpy</string>
+    <string name="logo">HELPY!</string>
+    <string name="lema">Soluciones para tu hogar</string>
+    <string name="atras">Atrás</string>
+
+    <!-- Pantalla de inicio -->
+    <string name="inicio_saludo">¡Hola! ¿Qué necesitas hoy?</string>
+    <string name="inicio_subtitulo">Elige una opción para empezar.</string>
+    <string name="opcion_necesito">Necesito Ayuda</string>
+    <string name="opcion_necesito_detalle">Encuentra a un profesional de confianza para arreglar algo en tu casa.</string>
+    <string name="opcion_ofrezco">Ofrezco Ayuda</string>
+    <string name="opcion_ofrezco_detalle">Regístrate como prestador y ofrece tu oficio a quienes lo necesitan.</string>
+    <string name="inicio_pie">Helpy conecta hogares con trabajadores de oficios.</string>
+
+    <!-- Buscador de oficios -->
+    <string name="buscar_titulo">¿Qué problema tienes en casa?</string>
+    <string name="buscar_pista">Busca un oficio o un problema</string>
+    <string name="buscar_limpiar">Borrar búsqueda</string>
+    <string name="buscar_sugerencias">Problemas comunes</string>
+    <string name="buscar_todos">Todos los oficios</string>
+    <string name="buscar_sin_resultados">No encontramos un oficio para «%1$s». Prueba con otra palabra, por ejemplo «luz» o «puerta».</string>
+    <string-array name="sugerencias">
+        <item>Fuga de agua</item>
+        <item>Se fue la luz</item>
+        <item>Puerta dañada</item>
+        <item>Grieta en la pared</item>
+        <item>Reja rota</item>
+        <item>Cerradura trabada</item>
+        <item>La lavadora no prende</item>
+    </string-array>
+    <plurals name="oficios_encontrados">
+        <item quantity="one">%d oficio encontrado</item>
+        <item quantity="many">%d oficios encontrados</item>
+        <item quantity="other">%d oficios encontrados</item>
+    </plurals>
+    <plurals name="trabajadores_disponibles">
+        <item quantity="one">%d trabajador disponible</item>
+        <item quantity="many">%d trabajadores disponibles</item>
+        <item quantity="other">%d trabajadores disponibles</item>
+    </plurals>
+
+    <!-- Lista de trabajadores -->
+    <string name="titulo_oficio">%1$s  %2$s</string>
+    <string name="ordenar_por">Ordenar por</string>
+    <string-array name="opciones_orden">
+        <item>Mejor calificación</item>
+        <item>Menor precio</item>
+        <item>Más trabajos</item>
+    </string-array>
+    <plurals name="trabajos_realizados">
+        <item quantity="one">%d trabajo realizado</item>
+        <item quantity="many">%d trabajos realizados</item>
+        <item quantity="other">%d trabajos realizados</item>
+    </plurals>
+    <string name="porcentaje_exito">%1$d %% exitosos</string>
+    <string name="titulo_senescyt">✓ Título SENESCYT</string>
+    <string name="por_hora">por hora</string>
+    <string name="calificacion_descripcion">Calificación: %1$s de 5 estrellas</string>
+    <string name="confirmar_titulo">Confirmar contratación</string>
+    <string name="confirmar_mensaje">¿Estás de acuerdo con contratar a %1$s?</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+
+    <!-- Chat -->
+    <string name="chat_estado">%1$s · En línea</string>
+    <string name="chat_escribiendo">Escribiendo…</string>
+    <string name="chat_pista">Escribe un mensaje</string>
+    <string name="chat_enviar">Enviar</string>
+    <string name="chat_inicio">Contrataste a %1$s (%2$s) por $%3$d la hora. Coordinen aquí los detalles del trabajo.</string>
+
+    <!-- Registro de prestadores -->
+    <string name="registro_titulo">Regístrate como prestador</string>
+    <string name="registro_subtitulo">Completa tus datos personales para ofrecer tus servicios en Helpy.</string>
+    <string name="campo_nombres">Nombres y apellidos</string>
+    <string name="campo_cedula">Cédula</string>
+    <string name="campo_celular">Celular</string>
+    <string name="campo_correo">Correo electrónico</string>
+    <string name="campo_ubicacion">Ubicación (ciudad y sector)</string>
+    <string name="pista_nombres">Ej. María José Pérez Andrade</string>
+    <string name="pista_cedula">10 dígitos</string>
+    <string name="pista_celular">09XXXXXXXX</string>
+    <string name="pista_correo">nombre@correo.com</string>
+    <string name="pista_ubicacion">Ej. Quito, La Carolina</string>
+    <string name="error_nombres">Escribe tus nombres y apellidos.</string>
+    <string name="error_cedula">La cédula no es válida. Revisa los 10 dígitos.</string>
+    <string name="error_celular">El celular debe tener 10 dígitos y empezar con 09.</string>
+    <string name="error_correo">Escribe un correo válido, por ejemplo nombre@correo.com.</string>
+    <string name="error_ubicacion">Escribe tu ciudad y tu sector.</string>
+    <string name="registro_continuar">Continuar</string>
+    <string name="senescyt_titulo">Una pregunta más</string>
+    <string name="senescyt_pregunta">¿Cuenta con un título registrado en SENESCYT que avale sus conocimientos?</string>
+
+    <!-- Registro terminado -->
+    <string name="registro_mensaje_con_titulo">Gracias por registrarte, evaluaremos tu perfil y te comunicaremos cualquier novedad (tiempo máximo de verificación: 2 días hábiles).</string>
+    <string name="registro_mensaje_sin_titulo">Gracias por registrarte, un asesor se contactará contigo para evaluar tus aptitudes (tiempo máximo de verificación: 4 días hábiles).</string>
+    <string name="registro_bienvenida">¡BIENVENIDO A HELPY!</string>
+    <string name="volver_inicio">Volver al inicio</string>
+</resources>

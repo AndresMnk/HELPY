@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema de toda la app: Material de Android, sin barra de título -->
+    <style name="Theme.Helpy" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/azul</item>
+        <item name="android:colorPrimaryDark">@color/azul_oscuro</item>
+        <item name="android:colorAccent">@color/azul</item>
+        <item name="android:colorControlActivated">@color/azul</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/azul_oscuro</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+        <item name="android:textColorSecondary">@color/texto_suave</item>
+        <item name="android:textColorHint">@color/texto_suave</item>
+        <item name="android:alertDialogTheme">@style/Theme.Helpy.Dialogo</item>
+    </style>
+
+    <!-- Pantalla de carga: todo azul -->
+    <style name="Theme.Helpy.Splash">
+        <item name="android:windowBackground">@color/azul</item>
+        <item name="android:statusBarColor">@color/azul</item>
+        <item name="android:navigationBarColor">@color/azul</item>
+    </style>
+
+    <!-- Ventanas de pregunta (Sí / No) -->
+    <style name="Theme.Helpy.Dialogo" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/azul</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+    </style>
+
+    <!-- Estilos que se repiten en las pantallas -->
+    <style name="Helpy.TituloCabecera" parent="">
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Helpy.BotonAtras" parent="">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:contentDescription">@string/atras</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:src">@drawable/ic_atras</item>
+    </style>
+
+    <style name="Helpy.Tarjeta" parent="">
+        <item name="android:background">@drawable/fondo_tarjeta_presionable</item>
+        <item name="android:elevation">1dp</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <style name="Helpy.Etiqueta" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">18dp</item>
+        <item name="android:layout_marginBottom">6dp</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Helpy.Campo" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:background">@drawable/campo_texto</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="Helpy.Error" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textColor">@color/rojo</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <style name="Helpy.BotonPrincipal" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:background">@drawable/boton_principal</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
